@@ -5,6 +5,7 @@
     *   [Dispatchers](Dispatchers)
     *   [Keybind submap](Keybind-submap)
 *   [Advanced configuration](Advanced-configuration)
+    *   [Wallpaper layers](Wallpaper-layers)
     *   [Per-monitor configuration](Per-monitor-configuration)
     *   [Dynamic workspaces](Dynamic-workspaces)
     *   [ALT + Tab overview](ALT-Tab-overview)
